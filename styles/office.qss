@@ -1,0 +1,452 @@
+/* Office Ribbon风格样式表 */
+
+QMainWindow {
+    background-color: #f3f2f1;
+}
+
+/* ========== 菜单栏 ========== */
+#ribbonMenuBar {
+    background-color: #2b579a;
+    color: white;
+    border-bottom: none;
+    padding: 0px;
+    min-height: 32px;
+}
+
+#ribbonMenuBar::item {
+    padding: 6px 16px;
+    background: transparent;
+    color: white;
+    border-radius: 3px;
+    margin: 2px 1px;
+}
+
+#ribbonMenuBar::item:selected {
+    background-color: #1e407c;
+}
+
+#ribbonMenuBar::item:pressed {
+    background-color: #163663;
+}
+
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #d0d0d0;
+    border-radius: 4px;
+    padding: 4px;
+}
+
+QMenu::item {
+    padding: 6px 28px 6px 24px;
+    border-radius: 3px;
+    margin: 2px;
+}
+
+QMenu::item:selected {
+    background-color: #e1ecf7;
+    color: #2b579a;
+}
+
+QMenu::separator {
+    height: 1px;
+    background: #e0e0e0;
+    margin: 4px 8px;
+}
+
+/* ========== Ribbon工具栏容器 ========== */
+#ribbonToolBar {
+    background-color: #f3f2f1;
+    border-bottom: 1px solid #e1dfdd;
+    padding: 0px;
+    spacing: 0px;
+}
+
+/* ========== Ribbon Tab Widget ========== */
+#ribbonTabWidget {
+    background-color: #f3f2f1;
+    border: none;
+}
+
+#ribbonTabWidget::pane {
+    border: none;
+    border-top: 1px solid #e1dfdd;
+    background-color: #faf9f8;
+    top: -1px;
+}
+
+#ribbonTabWidget QTabBar::tab {
+    background-color: #f3f2f1;
+    color: #333333;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 8px 20px;
+    margin-right: 2px;
+    font-size: 14px;
+}
+
+#ribbonTabWidget QTabBar::tab:selected {
+    background-color: #faf9f8;
+    color: #2b579a;
+    border-bottom: 2px solid #2b579a;
+    font-weight: bold;
+}
+
+#ribbonTabWidget QTabBar::tab:hover:!selected {
+    background-color: #eae9e8;
+    color: #2b579a;
+}
+
+/* ========== Ribbon Group ========== */
+QWidget[ribbonGroup="true"] {
+    background-color: transparent;
+}
+
+#ribbonGroupTitle {
+    color: #666666;
+    font-size: 11px;
+    padding: 2px 4px;
+    background-color: transparent;
+    border: none;
+}
+
+#ribbonSeparator {
+    color: #e1dfdd;
+    background-color: #e1dfdd;
+    width: 1px;
+    margin: 4px 6px;
+}
+
+/* ========== Ribbon按钮 ========== */
+#ribbonButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    color: #333333;
+    padding: 4px 8px;
+    min-width: 60px;
+    min-height: 64px;
+    font-size: 12px;
+}
+
+#ribbonButton:hover {
+    background-color: #e1ecf7;
+    border: 1px solid #a9c7e7;
+    color: #2b579a;
+}
+
+#ribbonButton:pressed {
+    background-color: #c7d9ef;
+    border: 1px solid #7fa6d9;
+}
+
+#ribbonButton:checked {
+    background-color: #d6e4f5;
+    border: 1px solid #8fb2de;
+    color: #2b579a;
+}
+
+#ribbonActionButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    color: #333333;
+    padding: 4px 8px;
+    min-width: 64px;
+    min-height: 64px;
+    font-size: 12px;
+}
+
+#ribbonActionButton:hover {
+    background-color: #e1ecf7;
+    border: 1px solid #a9c7e7;
+    color: #2b579a;
+}
+
+#ribbonActionButton:pressed {
+    background-color: #c7d9ef;
+    border: 1px solid #7fa6d9;
+}
+
+#ribbonSmallButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    color: #333333;
+    padding: 3px 8px;
+    min-height: 26px;
+    font-size: 12px;
+    text-align: left;
+}
+
+#ribbonSmallButton:hover {
+    background-color: #e1ecf7;
+    border: 1px solid #a9c7e7;
+    color: #2b579a;
+}
+
+/* ========== 普通按钮 ========== */
+QPushButton {
+    background-color: #2b579a;
+    color: white;
+    border: 1px solid #1e3d70;
+    border-radius: 4px;
+    padding: 6px 16px;
+    font-size: 13px;
+}
+
+QPushButton:hover {
+    background-color: #3a6bb5;
+    border: 1px solid #2b579a;
+}
+
+QPushButton:pressed {
+    background-color: #1e407c;
+    border: 1px solid #163663;
+}
+
+QPushButton:checked {
+    background-color: #4a80d0;
+    border: 1px solid #2b579a;
+}
+
+QPushButton:disabled {
+    background-color: #cccccc;
+    border: 1px solid #bbbbbb;
+    color: #888888;
+}
+
+/* ========== 3D查看器区域 ========== */
+Model3DViewer {
+    background-color: #faf9f8;
+    border: none;
+}
+
+/* ========== 停靠窗口 ========== */
+QDockWidget {
+    titlebar-close-icon: none;
+    titlebar-normal-icon: none;
+    background: #faf9f8;
+}
+
+QDockWidget::title {
+    background-color: #f3f2f1;
+    color: #333333;
+    padding: 8px 12px;
+    text-align: left;
+    font-weight: bold;
+    border: none;
+    border-bottom: 1px solid #e1dfdd;
+}
+
+QDockWidget::close-button,
+QDockWidget::float-button {
+    background-color: transparent;
+    border: none;
+    padding: 2px;
+    margin: 2px;
+    width: 16px;
+    height: 16px;
+    border-radius: 2px;
+}
+
+QDockWidget::close-button:hover,
+QDockWidget::float-button:hover {
+    background-color: #e1dfdd;
+}
+
+/* ========== 选项卡 ========== */
+QTabWidget::pane {
+    border: 1px solid #e1dfdd;
+    border-radius: 4px;
+    background: white;
+}
+
+QTabBar::tab {
+    background-color: #f3f2f1;
+    color: #333333;
+    border: 1px solid transparent;
+    border-bottom: none;
+    border-top-left-radius: 4px;
+    border-top-right-radius: 4px;
+    padding: 6px 16px;
+    margin-right: 2px;
+}
+
+QTabBar::tab:selected {
+    background-color: #ffffff;
+    color: #2b579a;
+    font-weight: bold;
+    border-color: #e1dfdd;
+}
+
+QTabBar::tab:hover:!selected {
+    background-color: #eae9e8;
+}
+
+/* ========== 表格和列表 ========== */
+QTableWidget,
+QTreeWidget,
+QListWidget,
+QTextEdit,
+QPlainTextEdit {
+    background-color: white;
+    border: 1px solid #e1dfdd;
+    border-radius: 3px;
+    selection-background-color: #c7d9ef;
+    selection-color: #2b579a;
+    outline: none;
+    padding: 4px;
+}
+
+QHeaderView::section {
+    background-color: #f3f2f1;
+    color: #333333;
+    padding: 6px 10px;
+    border: none;
+    border-right: 1px solid #e1dfdd;
+    border-bottom: 1px solid #e1dfdd;
+    font-weight: bold;
+}
+
+/* ========== 输入框 ========== */
+QLineEdit,
+QComboBox,
+QSpinBox,
+QDoubleSpinBox {
+    background-color: white;
+    border: 1px solid #e1dfdd;
+    border-radius: 3px;
+    padding: 5px 8px;
+    selection-background-color: #c7d9ef;
+    min-height: 22px;
+}
+
+QLineEdit:focus,
+QComboBox:focus,
+QSpinBox:focus,
+QDoubleSpinBox:focus {
+    border: 1px solid #2b579a;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox::down-arrow {
+    image: none;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #666666;
+}
+
+QComboBox QAbstractItemView {
+    background-color: white;
+    border: 1px solid #e1dfdd;
+    selection-background-color: #e1ecf7;
+    selection-color: #2b579a;
+}
+
+/* ========== 滚动条 ========== */
+QScrollBar:vertical {
+    background-color: #f3f2f1;
+    width: 14px;
+    border-radius: 0px;
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #c0c0c0;
+    border-radius: 7px;
+    min-height: 24px;
+    margin: 2px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #a0a0a0;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical {
+    height: 0px;
+}
+
+QScrollBar:horizontal {
+    background-color: #f3f2f1;
+    height: 14px;
+    border-radius: 0px;
+    margin: 0px;
+}
+
+QScrollBar::handle:horizontal {
+    background-color: #c0c0c0;
+    border-radius: 7px;
+    min-width: 24px;
+    margin: 2px;
+}
+
+QScrollBar::handle:horizontal:hover {
+    background-color: #a0a0a0;
+}
+
+QScrollBar::add-line:horizontal,
+QScrollBar::sub-line:horizontal {
+    width: 0px;
+}
+
+/* ========== 状态栏 ========== */
+QStatusBar {
+    background-color: #2b579a;
+    color: white;
+    border-top: 1px solid #1e3d70;
+}
+
+QStatusBar::item {
+    border: none;
+    padding: 2px 12px;
+}
+
+/* ========== 分组框 ========== */
+QGroupBox {
+    border: 1px solid #e1dfdd;
+    border-radius: 4px;
+    margin-top: 14px;
+    padding-top: 10px;
+    background-color: white;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 12px;
+    padding: 0 6px;
+    color: #2b579a;
+    font-weight: bold;
+    background-color: white;
+}
+
+/* ========== 全局字体 ========== */
+QWidget {
+    font-family: "Microsoft YaHei", "Segoe UI", "微软雅黑", Arial, sans-serif;
+    font-size: 13px;
+    color: #333333;
+}
+
+/* ========== 工具栏按钮 ========== */
+QToolBar QToolButton {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    padding: 4px 8px;
+    color: #333333;
+}
+
+QToolBar QToolButton:hover {
+    background-color: #e1ecf7;
+    border: 1px solid #a9c7e7;
+    color: #2b579a;
+}
+
+QToolBar QToolButton:pressed {
+    background-color: #c7d9ef;
+    border: 1px solid #7fa6d9;
+}

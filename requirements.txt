@@ -1,0 +1,5 @@
+# GUI框架
+PyQt5>=5.15.0
+
+# 3D CAD - pythonocc核心库
+pythonocc-core>=0.18.2
